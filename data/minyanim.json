@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:30:32.820Z",
+  "generated_at": "2027-01-02T02:32:10.708Z",
   "source": "teaneckminyanim.com",
   "days": {
     "2026-12-29": {
@@ -2162,7 +2162,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:07.711Z"
+        "fetched_at": "2027-01-02T02:31:47.144Z"
       },
       "bmob": {
         "shacharis": [
@@ -2194,7 +2194,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:07.994Z"
+        "fetched_at": "2027-01-02T02:31:47.407Z"
       },
       "bais-menachem": {
         "shacharis": [
@@ -2208,10 +2208,14 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:08.276Z"
+        "fetched_at": "2027-01-02T02:31:47.669Z"
       },
       "beth-aaron": {
         "shacharis": [
+          {
+            "label": "Shacharis",
+            "time": "6:30 AM"
+          },
           {
             "label": "Shacharis",
             "time": "7:15 AM"
@@ -2223,10 +2227,6 @@
           {
             "label": "Shacharis",
             "time": "8:45 AM"
-          },
-          {
-            "label": "Shacharis",
-            "time": "9:15 AM"
           }
         ],
         "mincha": [
@@ -2237,10 +2237,10 @@
         ],
         "maariv": [],
         "sources": {
-          "shacharis": "shul",
-          "mincha": "shul"
+          "shacharis": "aggregator",
+          "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:08.558Z"
+        "fetched_at": "2027-01-02T02:31:47.931Z"
       },
       "beth-abraham": {
         "shacharis": [
@@ -2272,7 +2272,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:08.842Z"
+        "fetched_at": "2027-01-02T02:31:48.194Z"
       },
       "bnai-yeshurun": {
         "shacharis": [
@@ -2328,7 +2328,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:09.127Z"
+        "fetched_at": "2027-01-02T02:31:48.460Z"
       },
       "jewish-center": {
         "shacharis": [
@@ -2348,7 +2348,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:09.410Z"
+        "fetched_at": "2027-01-02T02:31:48.724Z"
       },
       "shtiebel": {
         "shacharis": [
@@ -2362,7 +2362,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:09.691Z"
+        "fetched_at": "2027-01-02T02:31:48.984Z"
       },
       "keter-torah": {
         "shacharis": [
@@ -2388,7 +2388,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:09.973Z"
+        "fetched_at": "2027-01-02T02:31:49.246Z"
       },
       "lieber": {
         "shacharis": [
@@ -2402,13 +2402,13 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:10.254Z"
+        "fetched_at": "2027-01-02T02:31:49.505Z"
       },
       "maayan-judaica": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:10.535Z"
+        "fetched_at": "2027-01-02T02:31:49.765Z"
       },
       "ohr-hatorah": {
         "shacharis": [
@@ -2436,7 +2436,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:10.818Z"
+        "fetched_at": "2027-01-02T02:31:50.026Z"
       },
       "ohr-saadya": {
         "shacharis": [
@@ -2460,7 +2460,7 @@
           "mincha": "shul",
           "edge": "shul"
         },
-        "fetched_at": "2027-01-01T16:30:11.101Z"
+        "fetched_at": "2027-01-02T02:31:50.287Z"
       },
       "one500": {
         "shacharis": [
@@ -2474,7 +2474,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:11.381Z"
+        "fetched_at": "2027-01-02T02:31:50.547Z"
       },
       "rinat": {
         "shacharis": [
@@ -2506,7 +2506,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:11.663Z"
+        "fetched_at": "2027-01-02T02:31:50.810Z"
       },
       "shaare-tefillah": {
         "shacharis": [
@@ -2530,7 +2530,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:11.945Z"
+        "fetched_at": "2027-01-02T02:31:51.071Z"
       },
       "shaarei-orah": {
         "shacharis": [
@@ -2548,7 +2548,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:12.226Z"
+        "fetched_at": "2027-01-02T02:31:51.333Z"
       },
       "chabad": {
         "shacharis": [
@@ -2562,7 +2562,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:12.507Z"
+        "fetched_at": "2027-01-02T02:31:51.594Z"
       },
       "teaneck-square": {
         "shacharis": [
@@ -2576,13 +2576,13 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:12.788Z"
+        "fetched_at": "2027-01-02T02:31:51.855Z"
       },
       "westgate": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:13.067Z"
+        "fetched_at": "2027-01-02T02:31:52.114Z"
       },
       "windrose": {
         "shacharis": [],
@@ -2596,7 +2596,7 @@
         "sources": {
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:13.347Z"
+        "fetched_at": "2027-01-02T02:31:52.375Z"
       },
       "yeshivas-bais-mordechai": {
         "shacharis": [
@@ -2620,7 +2620,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:13.628Z"
+        "fetched_at": "2027-01-02T02:31:52.635Z"
       },
       "young-israel-of-teaneck": {
         "shacharis": [
@@ -2642,7 +2642,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:13.909Z"
+        "fetched_at": "2027-01-02T02:31:52.897Z"
       }
     },
     "2027-01-02": {
@@ -2676,7 +2676,7 @@
           "shacharis": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:14.192Z"
+        "fetched_at": "2027-01-02T02:31:53.160Z"
       },
       "bmob": {
         "shacharis": [
@@ -2714,7 +2714,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:14.476Z"
+        "fetched_at": "2027-01-02T02:31:53.423Z"
       },
       "bais-menachem": {
         "shacharis": [
@@ -2728,7 +2728,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:14.757Z"
+        "fetched_at": "2027-01-02T02:31:53.684Z"
       },
       "beth-aaron": {
         "shacharis": [
@@ -2738,21 +2738,20 @@
           },
           {
             "label": "Shacharis",
-            "time": "8:00 AM",
-            "raw": "Shacharit"
+            "time": "8:00 AM"
           },
           {
             "label": "Shacharis",
             "time": "8:45 AM"
           },
           {
-            "label": "Teen Minyan",
+            "label": "Shacharis",
             "time": "9:15 AM"
           }
         ],
         "mincha": [
           {
-            "label": "Early Mincha",
+            "label": "Mincha",
             "time": "1:45 PM"
           },
           {
@@ -2766,17 +2765,16 @@
             "time": "5:20 PM"
           }
         ],
-        "source": "shul",
         "edge": {
           "havdalah": "5:31 PM"
         },
-        "fetched_at": "2027-01-01T16:29:56.805Z",
         "sources": {
-          "shacharis": "shul",
-          "mincha": "shul",
-          "maariv": "shul",
+          "shacharis": "aggregator",
+          "mincha": "aggregator",
+          "maariv": "aggregator",
           "edge": "shul"
-        }
+        },
+        "fetched_at": "2027-01-02T02:31:53.947Z"
       },
       "beth-abraham": {
         "shacharis": [
@@ -2826,7 +2824,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:15.041Z"
+        "fetched_at": "2027-01-02T02:31:54.211Z"
       },
       "bnai-yeshurun": {
         "shacharis": [
@@ -2872,7 +2870,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:15.326Z"
+        "fetched_at": "2027-01-02T02:31:54.476Z"
       },
       "jewish-center": {
         "shacharis": [
@@ -2900,31 +2898,31 @@
           "shacharis": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:15.609Z"
+        "fetched_at": "2027-01-02T02:31:54.738Z"
       },
       "shtiebel": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:15.889Z"
+        "fetched_at": "2027-01-02T02:31:54.998Z"
       },
       "keter-torah": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:16.171Z"
+        "fetched_at": "2027-01-02T02:31:55.260Z"
       },
       "lieber": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:16.451Z"
+        "fetched_at": "2027-01-02T02:31:55.521Z"
       },
       "maayan-judaica": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:16.733Z"
+        "fetched_at": "2027-01-02T02:31:55.780Z"
       },
       "ohr-hatorah": {
         "shacharis": [
@@ -2962,7 +2960,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:17.017Z"
+        "fetched_at": "2027-01-02T02:31:56.044Z"
       },
       "ohr-saadya": {
         "shacharis": [
@@ -2991,7 +2989,7 @@
         "edge": {
           "havdalah": "5:30 PM"
         },
-        "fetched_at": "2027-01-01T16:30:07.274Z",
+        "fetched_at": "2027-01-02T02:31:46.825Z",
         "sources": {
           "shacharis": "shul",
           "mincha": "shul",
@@ -3003,7 +3001,7 @@
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:17.298Z"
+        "fetched_at": "2027-01-02T02:31:56.304Z"
       },
       "rinat": {
         "shacharis": [
@@ -3045,7 +3043,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:17.582Z"
+        "fetched_at": "2027-01-02T02:31:56.568Z"
       },
       "shaare-tefillah": {
         "shacharis": [
@@ -3071,7 +3069,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:17.864Z"
+        "fetched_at": "2027-01-02T02:31:56.828Z"
       },
       "shaarei-orah": {
         "shacharis": [
@@ -3085,7 +3083,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:18.145Z"
+        "fetched_at": "2027-01-02T02:31:57.090Z"
       },
       "chabad": {
         "shacharis": [
@@ -3099,25 +3097,25 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:18.426Z"
+        "fetched_at": "2027-01-02T02:31:57.352Z"
       },
       "teaneck-square": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:18.707Z"
+        "fetched_at": "2027-01-02T02:31:57.613Z"
       },
       "westgate": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:18.988Z"
+        "fetched_at": "2027-01-02T02:31:57.871Z"
       },
       "windrose": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:19.269Z"
+        "fetched_at": "2027-01-02T02:31:58.132Z"
       },
       "yeshivas-bais-mordechai": {
         "shacharis": [
@@ -3147,13 +3145,13 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:19.552Z"
+        "fetched_at": "2027-01-02T02:31:58.392Z"
       },
       "young-israel-of-teaneck": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:19.833Z"
+        "fetched_at": "2027-01-02T02:31:58.653Z"
       }
     },
     "2027-01-03": {
@@ -3179,7 +3177,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:20.116Z"
+        "fetched_at": "2027-01-02T02:31:58.914Z"
       },
       "bmob": {
         "shacharis": [
@@ -3211,7 +3209,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:20.398Z"
+        "fetched_at": "2027-01-02T02:31:59.177Z"
       },
       "bais-menachem": {
         "shacharis": [
@@ -3225,7 +3223,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:20.679Z"
+        "fetched_at": "2027-01-02T02:31:59.437Z"
       },
       "beth-aaron": {
         "shacharis": [
@@ -3271,7 +3269,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:20.963Z"
+        "fetched_at": "2027-01-02T02:31:59.701Z"
       },
       "beth-abraham": {
         "shacharis": [
@@ -3317,7 +3315,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:21.247Z"
+        "fetched_at": "2027-01-02T02:31:59.964Z"
       },
       "bnai-yeshurun": {
         "shacharis": [
@@ -3403,7 +3401,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:21.535Z"
+        "fetched_at": "2027-01-02T02:32:00.231Z"
       },
       "jewish-center": {
         "shacharis": [
@@ -3423,7 +3421,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:21.817Z"
+        "fetched_at": "2027-01-02T02:32:00.492Z"
       },
       "shtiebel": {
         "shacharis": [
@@ -3449,7 +3447,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:22.097Z"
+        "fetched_at": "2027-01-02T02:32:00.754Z"
       },
       "keter-torah": {
         "shacharis": [
@@ -3479,7 +3477,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:22.380Z"
+        "fetched_at": "2027-01-02T02:32:01.015Z"
       },
       "lieber": {
         "shacharis": [],
@@ -3499,13 +3497,13 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:22.660Z"
+        "fetched_at": "2027-01-02T02:32:01.277Z"
       },
       "maayan-judaica": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:22.943Z"
+        "fetched_at": "2027-01-02T02:32:01.537Z"
       },
       "ohr-hatorah": {
         "shacharis": [
@@ -3547,7 +3545,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:23.228Z"
+        "fetched_at": "2027-01-02T02:32:01.800Z"
       },
       "ohr-saadya": {
         "shacharis": [
@@ -3571,7 +3569,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:23.510Z"
+        "fetched_at": "2027-01-02T02:32:02.062Z"
       },
       "one500": {
         "shacharis": [
@@ -3597,7 +3595,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:23.790Z"
+        "fetched_at": "2027-01-02T02:32:02.324Z"
       },
       "rinat": {
         "shacharis": [
@@ -3635,7 +3633,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:24.074Z"
+        "fetched_at": "2027-01-02T02:32:02.587Z"
       },
       "shaare-tefillah": {
         "shacharis": [
@@ -3659,7 +3657,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:24.355Z"
+        "fetched_at": "2027-01-02T02:32:02.849Z"
       },
       "shaarei-orah": {
         "shacharis": [
@@ -3679,7 +3677,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:24.637Z"
+        "fetched_at": "2027-01-02T02:32:03.110Z"
       },
       "chabad": {
         "shacharis": [
@@ -3709,7 +3707,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:24.921Z"
+        "fetched_at": "2027-01-02T02:32:03.371Z"
       },
       "teaneck-square": {
         "shacharis": [
@@ -3739,7 +3737,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:25.203Z"
+        "fetched_at": "2027-01-02T02:32:03.633Z"
       },
       "westgate": {
         "shacharis": [
@@ -3769,13 +3767,13 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:25.485Z"
+        "fetched_at": "2027-01-02T02:32:03.896Z"
       },
       "windrose": {
         "shacharis": [],
         "mincha": [],
         "maariv": [],
-        "fetched_at": "2027-01-01T16:30:25.766Z"
+        "fetched_at": "2027-01-02T02:32:04.155Z"
       },
       "yeshivas-bais-mordechai": {
         "shacharis": [
@@ -3805,7 +3803,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:26.048Z"
+        "fetched_at": "2027-01-02T02:32:04.418Z"
       },
       "young-israel-of-teaneck": {
         "shacharis": [
@@ -3839,7 +3837,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:26.330Z"
+        "fetched_at": "2027-01-02T02:32:04.682Z"
       }
     },
     "2027-01-04": {
@@ -3865,7 +3863,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:26.614Z"
+        "fetched_at": "2027-01-02T02:32:04.943Z"
       },
       "bmob": {
         "shacharis": [
@@ -3899,7 +3897,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:26.897Z"
+        "fetched_at": "2027-01-02T02:32:05.205Z"
       },
       "bais-menachem": {
         "shacharis": [
@@ -3913,7 +3911,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:27.177Z"
+        "fetched_at": "2027-01-02T02:32:05.466Z"
       },
       "beth-aaron": {
         "shacharis": [
@@ -3959,7 +3957,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:27.460Z"
+        "fetched_at": "2027-01-02T02:32:05.729Z"
       },
       "beth-abraham": {
         "shacharis": [
@@ -4013,7 +4011,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:27.745Z"
+        "fetched_at": "2027-01-02T02:32:05.993Z"
       },
       "bnai-yeshurun": {
         "shacharis": [
@@ -4103,7 +4101,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:28.032Z"
+        "fetched_at": "2027-01-02T02:32:06.260Z"
       },
       "jewish-center": {
         "shacharis": [
@@ -4123,7 +4121,7 @@
           "shacharis": "aggregator",
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:28.313Z"
+        "fetched_at": "2027-01-02T02:32:06.521Z"
       },
       "shtiebel": {
         "shacharis": [
@@ -4137,7 +4135,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:28.593Z"
+        "fetched_at": "2027-01-02T02:32:06.781Z"
       },
       "keter-torah": {
         "shacharis": [
@@ -4179,7 +4177,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:28.875Z"
+        "fetched_at": "2027-01-02T02:32:07.045Z"
       },
       "lieber": {
         "shacharis": [
@@ -4205,7 +4203,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:29.156Z"
+        "fetched_at": "2027-01-02T02:32:07.305Z"
       },
       "maayan-judaica": {
         "shacharis": [],
@@ -4219,7 +4217,7 @@
         "sources": {
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:29.437Z"
+        "fetched_at": "2027-01-02T02:32:07.566Z"
       },
       "ohr-hatorah": {
         "shacharis": [
@@ -4261,7 +4259,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:29.720Z"
+        "fetched_at": "2027-01-02T02:32:07.829Z"
       },
       "ohr-saadya": {
         "shacharis": [
@@ -4279,7 +4277,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:30.002Z"
+        "fetched_at": "2027-01-02T02:32:08.089Z"
       },
       "one500": {
         "shacharis": [
@@ -4305,7 +4303,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:30.284Z"
+        "fetched_at": "2027-01-02T02:32:08.351Z"
       },
       "rinat": {
         "shacharis": [
@@ -4343,7 +4341,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:30.567Z"
+        "fetched_at": "2027-01-02T02:32:08.613Z"
       },
       "shaare-tefillah": {
         "shacharis": [
@@ -4363,7 +4361,7 @@
           "shacharis": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:30.849Z"
+        "fetched_at": "2027-01-02T02:32:08.874Z"
       },
       "shaarei-orah": {
         "shacharis": [
@@ -4381,7 +4379,7 @@
         "sources": {
           "shacharis": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:31.130Z"
+        "fetched_at": "2027-01-02T02:32:09.136Z"
       },
       "chabad": {
         "shacharis": [
@@ -4407,7 +4405,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:31.411Z"
+        "fetched_at": "2027-01-02T02:32:09.398Z"
       },
       "teaneck-square": {
         "shacharis": [
@@ -4437,7 +4435,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:31.692Z"
+        "fetched_at": "2027-01-02T02:32:09.660Z"
       },
       "westgate": {
         "shacharis": [],
@@ -4461,7 +4459,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:31.974Z"
+        "fetched_at": "2027-01-02T02:32:09.920Z"
       },
       "windrose": {
         "shacharis": [],
@@ -4475,7 +4473,7 @@
         "sources": {
           "mincha": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:32.256Z"
+        "fetched_at": "2027-01-02T02:32:10.182Z"
       },
       "yeshivas-bais-mordechai": {
         "shacharis": [
@@ -4505,7 +4503,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:32.538Z"
+        "fetched_at": "2027-01-02T02:32:10.444Z"
       },
       "young-israel-of-teaneck": {
         "shacharis": [
@@ -4543,7 +4541,7 @@
           "mincha": "aggregator",
           "maariv": "aggregator"
         },
-        "fetched_at": "2027-01-01T16:30:32.819Z"
+        "fetched_at": "2027-01-02T02:32:10.707Z"
       }
     }
   }
